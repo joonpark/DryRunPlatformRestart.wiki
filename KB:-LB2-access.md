@@ -16,8 +16,7 @@ If access is required, create a Zendesk ticket to request permission to access L
 Alternatively, you can connect to any MFA Openvpn Server and get direct access to LB2 via the WA1 NOC server.    
 
 **NOC SERVERS**
-WA1T3NNOC01/WA1T3NCCNOC01
-LB2T3NCCNOC02
+WA1T3NNOC01  WA1T3NCCNOC01  LB2T3NCCNOC02
 
 **LB2 Control**
 https://control.ppe.ctl.io/
