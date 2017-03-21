@@ -2,7 +2,7 @@
 This article outlines steps to access the LB2 environment. 
 NOTE: This process is not required to perform a Platform restart in LB2.  
 
-**Prerequisites: **
+**Prerequisites:**
 Safenet token with permission to access the LB2 environment.  (All CC should already have this)
 LB2 Openvpn cert/config: https://ctl243.sharepoint.com/Operations/Lists/Admin%20VPNs/DispForm.aspx?ID=10
 
